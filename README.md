@@ -8,7 +8,6 @@ This repository intentionally does not duplicate the CSV. Generate or grab `tita
 
 ## Repository Contents
 - `titanic_eda_visualizations.ipynb` — Multi-cell Seaborn & Matplotlib EDA notebook
-- `figures/` *(optional)* — Exported PNG charts for quick preview
 - `README.md`
 
 ## Visualizations Included
@@ -22,5 +21,5 @@ This repository intentionally does not duplicate the CSV. Generate or grab `tita
 
 ## How to Run (Colab)
 1. Download `titanic_cleaned.csv` from `Data-cleaning-using-python-and-pandas`.
-2. Open `titanic_eda_visualizations.ipynb` in Google Colab and upload `titanic_cleaned.csv` to the **Files** sidebar.
+2. Open `data visualization on titanic_cleaned.ipynb` in Google Colab and upload `titanic_cleaned.csv` to the **Files** sidebar.
 3. Run all cells in order.
